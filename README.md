@@ -1,6 +1,13 @@
-### Hi there, I'm [Zine](https://zinelabidiin.github.io/zv) 👋
 
-Welcome to my profile! As a dedicated professional, I take pride in providing the best services to my clients. With a focus on delivering excellence, I ensure that each project is handled with utmost care and attention to detail. My goal is to offer quick and efficient solutions that meet and exceed your expectations.
+####Hello bello, I'm Zine 👋
+
+Welcome to my GitHub! I am a Technical Support Specialist and Software Developer dedicated to building reliable systems, automating workflows, and resolving complex technical issues. My focus is on delivering fast, scalable, and user-centric solutions that keep operations running smoothly.
+
+What I Bring to the Table
+
+• End-to-End Problem Solving. I diagnose root causes quickly across application code, databases, and Linux environments to minimize downtime.
+• Automation & Efficiency. I write clean scripts and backend logic to streamline repetitive tasks and improve system performance.
+• Customer-First Technical Support. I translate complex technical issues into clear, actionable solutions for both technical teams and end users.
 
 When you choose to work with me, you can expect:
 
