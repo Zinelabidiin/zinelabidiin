@@ -1,5 +1,5 @@
 
-####Hello bello, I'm Zine 👋
+Hello, name's Zine 👋
 
 Welcome to my GitHub! I am a Technical Support Specialist and Software Developer dedicated to building reliable systems, automating workflows, and resolving complex technical issues. My focus is on delivering fast, scalable, and user-centric solutions that keep operations running smoothly.
 
