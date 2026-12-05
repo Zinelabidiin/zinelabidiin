@@ -6,8 +6,11 @@ Welcome to my GitHub! I am a Technical Support Specialist and Software Developer
 What I Bring to the Table
 
 • End-to-End Problem Solving. I diagnose root causes quickly across application code, databases, and Linux environments to minimize downtime.
+
 • Automation & Efficiency. I write clean scripts and backend logic to streamline repetitive tasks and improve system performance.
+
 • Customer-First Technical Support. I translate complex technical issues into clear, actionable solutions for both technical teams and end users.
+
 
 When you choose to work with me, you can expect:
 
@@ -29,8 +32,8 @@ Unparalleled Quality I have honed my skills through years of experience and cons
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)&nbsp;
 ![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)&nbsp;
-<!-- ![AWS](https://img.shields.io/badge/Amazon_AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white)&nbsp;
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&logo=google-cloud&logoColor=white)&nbsp; -->
+![AWS](https://img.shields.io/badge/Amazon_AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white)&nbsp;
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&logo=google-cloud&logoColor=white)&nbsp;
 
 
 ## Connect with me:
